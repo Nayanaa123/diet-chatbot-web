@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DietBot — Advanced</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>DietBot 🥦</h1>
+      <div id="profile">
+        <input id="userName" placeholder="Your name (save)" />
+        <input id="calGoal" placeholder="Daily cal goal (kcal)" />
+        <button id="saveProfile">Save</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="chatWindow"></div>
+
+      <div id="controls">
+        <input type="text" id="userInput" placeholder="Ask about breakfast, recipe, calories, plan..." />
+        <button id="sendBtn">Send</button>
+        <button id="suggestBtn">Suggestions</button>
+      </div>
+
+      <div id="suggestions" class="hidden"></div>
+
+      <section id="recipeEditor">
+        <h3>Add custom recipe</h3>
+        <input id="newRecipeName" placeholder="Recipe name" />
+        <textarea id="newRecipeIngredients" placeholder="Ingredients (one per line)"></textarea>
+        <textarea id="newRecipeSteps" placeholder="Steps (one per line)"></textarea>
+        <input id="newRecipeCalories" placeholder="Total calories (kcal)" />
+        <button id="addRecipeBtn">Add recipe</button>
+      </section>
+    </main>
+
+    <footer>
+      <small>Local demo — data saved to your browser only</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
